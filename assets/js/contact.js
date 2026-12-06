@@ -1,4 +1,0 @@
-/**
- * File contact.js.
- *
-*/
